@@ -34,12 +34,13 @@
     "mounts": [
         "source=${localEnv:USERPROFILE}/.gitconfig,target=/home/openedge/.gitconfig,type=bind,consistency=cached,readonly",
         "source=${localEnv:USERPROFILE}/.gitconfig-devpod,target=/home/openedge/.gitconfig-devpod,type=bind,consistency=cached",
-        "source=${localEnv:USERPROFILE}/.ssh/id_ed25519_sk.pub,target=/home/openedge/.ssh/id_ed25519_sk.pub,type=bind,consistency=cached,readonly"
+        "source=${localEnv:USERPROFILE}/.ssh/id_ed25519_sk.pub,target=/home/openedge/.ssh/id_ed25519_sk.pub,type=bind,consistency=cached,readonly",
+        "source=${localEnv:USERPROFILE}/.openedge/vscode/mcp.json,target=/home/openedge/.config/Code/User/mcp.json,type=bind,consistency=readonly"
     ],
     "containerEnv": {
         "GIT_CONFIG_COUNT": "1",
         "GIT_CONFIG_KEY_0": "safe.directory",
-        "GIT_CONFIG_VALUE_0": "/workspaces/${localWorkspaceFolderBasename}",
+        "GIT_CONFIG_VALUE_0": "/workspaces/content",
         "PROPATH": "./src,./bin",
         "OE_MCP_API_KEY": "${localEnv:OE_MCP_API_KEY}"
     },
